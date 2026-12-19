@@ -1,0 +1,36 @@
+[submodule "mods/dl47s-redpower"]
+	path = mods/dl47s-redpower
+	url = https://github.com/DoLonaAnd/dl47s-redpower
+[submodule "mods/dl47s-farmers"]
+	path = mods/dl47s-farmers
+	url = https://github.com/DoLonaAnd/dl47s-farmers
+[submodule "mods/anchor-points"]
+	path = mods/anchor-points
+	url = https://github.com/DoLonaAnd/anchor-points
+[submodule "mods/mega-stacks"]
+	path = mods/mega-stacks
+	url = https://github.com/DoLonaAnd/mega-stacks
+[submodule "mods/gui-scale-plus"]
+	path = mods/gui-scale-plus
+	url = https://github.com/DoLonaAnd/gui-scale-plus
+[submodule "mods/player-locator"]
+	path = mods/player-locator
+	url = https://github.com/DoLonaAnd/player-locator
+[submodule "mods/solar-rf"]
+	path = mods/solar-rf
+	url = https://github.com/DoLonaAnd/solar-rf
+[submodule "mods/fe-rf-compat"]
+	path = mods/fe-rf-compat
+	url = https://github.com/DoLonaAnd/fe-rf-compat
+[submodule "mods/helix-stacker"]
+	path = mods/helix-stacker
+	url = https://github.com/DoLonaAnd/helix-stacker
+[submodule "mods/mass-builder"]
+	path = mods/mass-builder
+	url = https://github.com/DoLonaAnd/mass-builder
+[submodule "mods/all-breaker-control-panel"]
+	path = mods/all-breaker-control-panel
+	url = https://github.com/DoLonaAnd/all-breaker-control-panel
+[submodule "mods/mw-parts-lookup"]
+	path = mods/mw-parts-lookup
+	url = https://github.com/DoLonaAnd/mw-parts-lookup
