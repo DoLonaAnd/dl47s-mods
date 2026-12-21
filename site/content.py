@@ -17,7 +17,7 @@ V = dict(glass='ガラス', redstone='レッドストーン', daylight='日照�
          bowl='ボウル', shears='ハサミ', workbench='作業台', fish='生のタラ／生の鮭')
 
 MODS = [
-    dict(id='redpower', name='DL47s RedPower', version='2.7.0', icon='rp:items/rf_sword', color='#d8322e',
+    dict(id='redpower', name='DL47s RedPower', version='2.7.1', icon='rp:items/rf_sword', color='#d8322e',
          short='発電・蓄電・機械・RF装備をまとめたエネルギーMOD',
          need='サーバーと全員', jar='dl47sredpower.jar',
          body='ソーラーパネルや風力・地熱・バイオ・牛乳の発電機で電気を作り、RFタンクにためて、粉砕・修理・植物の培養・充電をする機械を動かします。'

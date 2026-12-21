@@ -11,7 +11,7 @@ def ch(mod, id, title, html):
 ch('all', 'install', 'はじめに・導入', '''
 <p>この説明書は、Minecraft 1.12.2（Forge 14.23.5）用の自作MOD 6本についてまとめたものです。</p>
 <table class="stack"><thead><tr><th>MOD</th><th>版</th><th>必要な所</th></tr></thead><tbody>
-<tr><td>DL47s RedPower</td><td>2.7.0</td><td>サーバーと全員</td></tr>
+<tr><td>DL47s RedPower</td><td>2.7.1</td><td>サーバーと全員</td></tr>
 <tr><td>DL47s Farmers</td><td>1.1.0</td><td>サーバーと全員</td></tr>
 <tr><td>Anchor Points</td><td>1.3.0</td><td>サーバーと使う人</td></tr>
 <tr><td>Mega Stacks</td><td>1.0.4</td><td>サーバーと全員（版をそろえる）</td></tr>
